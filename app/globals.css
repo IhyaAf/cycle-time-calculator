@@ -1,14 +1,47 @@
+:root {
+  --navy: #13233f;
+  --navy-deep: #0f1b31;
+  --blue: #00649a;
+  --red: #cc0000;
+  --mist: #dfe3ea;
+  --ink: #111318;
+}
 * { box-sizing: border-box; }
-body { margin: 0; font-family: system-ui, sans-serif; background: #f3f5f8; color: #17202e; }
-main { max-width: 640px; margin: 0 auto; padding: 24px 16px; }
-h1 { margin: 0; font-size: 1.6rem; }
-.hint { color: #586478; }
-.card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 16px; box-shadow: 0 1px 4px #0001; }
-.card:first-of-type { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-label { display: grid; gap: 4px; font-size: .85rem; font-weight: 600; }
-input, select { font: inherit; padding: 10px; border: 1px solid #7aa7e0; border-radius: 8px; background: #dbeafe; color: inherit; width: 100%; }
-input:disabled { background: #eceff3; border-color: #ccd2da; }
-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
-th, td { text-align: left; padding: 8px 4px; border-bottom: 1px solid #e3e7ed; }
-.total { display: flex; justify-content: space-between; align-items: center; margin: 16px 0 0; font-weight: 600; }
-.total strong { font-size: 2rem; color: #15803d; }
+body { margin: 0; font-family: var(--font), system-ui, sans-serif; background: var(--mist); color: var(--ink); }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+
+.topbar { position: sticky; top: 0; z-index: 1; background: var(--navy); color: #fff; box-shadow: 0 2px 8px #0004; }
+.topbar .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.brand { font-weight: 800; font-size: 1.1rem; }
+.topbar a { color: #fff; text-decoration: none; font-weight: 600; padding-bottom: 4px; border-bottom: 2px solid var(--red); }
+
+.hero { color: #fff; padding: 56px 0 104px; background: linear-gradient(105deg, #2a1533 0%, #4a4240 45%, #5a2028 80%, #2b0f1c 100%); }
+.hero h1 { margin: 0 0 12px; font-size: clamp(2.2rem, 7vw, 4.2rem); line-height: 1; font-weight: 800; letter-spacing: -.02em; }
+.hero p { margin: 0 0 28px; font-size: 1.1rem; max-width: 34em; }
+.button { display: inline-block; background: var(--red); color: #fff; padding: 18px 44px; font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; }
+.button:hover { background: #a80000; }
+
+main.wrap { padding-bottom: 56px; }
+.card { background: #fff; padding: 32px; box-shadow: 0 8px 30px #0001; scroll-margin-top: 88px; }
+.form { position: relative; margin-top: -56px; }
+.kicker { display: inline-block; margin: 0; letter-spacing: .04em; }
+.kicker::after { content: ''; display: block; width: 30px; height: 2px; background: var(--red); margin-top: 6px; }
+h2 { margin: 8px 0 24px; font-size: 2rem; font-weight: 800; }
+.fields { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+label { display: grid; gap: 6px; font-size: .85rem; font-weight: 700; }
+input, select { font: inherit; width: 100%; padding: 12px; color: inherit; background: #e8f2f9; border: 0; border-bottom: 3px solid var(--blue); border-radius: 0; }
+input:disabled { background: #eef0f3; border-color: #c5cbd4; color: #8a929e; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+
+.results { margin-top: 40px; scroll-margin-top: 88px; }
+.stages { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.stage { background: var(--navy-deep); color: #fff; }
+.badge { width: 88px; height: 96px; margin-left: 32px; display: grid; place-items: center; background: var(--blue); border-radius: 0 0 44px 44px; font-size: 1.8rem; font-weight: 800; }
+.stage h3 { margin: 20px 32px 16px; font-size: 1.4rem; }
+.stage dl { margin: 0 32px 24px; display: grid; grid-template-columns: auto 1fr; gap: 8px 16px; font-variant-numeric: tabular-nums; }
+.stage dt { color: #b8c0cf; }
+.stage dd { margin: 0; text-align: right; font-weight: 700; }
+.total { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin-top: 20px; padding: 24px 32px; background: #fff; border-left: 6px solid var(--red); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--navy); }
+.total strong { font-size: 2.6rem; letter-spacing: 0; }
+
+footer { background: var(--navy-deep); color: #b8c0cf; padding: 24px 0; font-size: .85rem; }
