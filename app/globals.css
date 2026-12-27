@@ -15,7 +15,9 @@ body { margin: 0; font-family: var(--font), system-ui, sans-serif; background: v
 .brand { font-weight: 800; font-size: 1.1rem; }
 .topbar a { color: #fff; text-decoration: none; font-weight: 600; padding-bottom: 4px; border-bottom: 2px solid var(--red); }
 
-.hero { color: #fff; padding: 56px 0 104px; background: linear-gradient(105deg, #2a1533 0%, #4a4240 45%, #5a2028 80%, #2b0f1c 100%); }
+.hero { color: #fff; padding: 72px 0 128px; background: linear-gradient(90deg, #1b0f22e6 0%, #1b0f22a6 45%, #3a101833 100%), url('./hero.jpg') center 45% / cover no-repeat; }
+.hero .wrap { text-shadow: 0 2px 12px #000a; }
+.hero .button { text-shadow: none; }
 .hero h1 { margin: 0 0 12px; font-size: clamp(2.2rem, 7vw, 4.2rem); line-height: 1; font-weight: 800; letter-spacing: -.02em; }
 .hero p { margin: 0 0 28px; font-size: 1.1rem; max-width: 34em; }
 .button { display: inline-block; background: var(--red); color: #fff; padding: 18px 44px; font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; }
