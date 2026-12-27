@@ -48,5 +48,6 @@ input:disabled { background: #eef0f3; border-color: #c5cbd4; color: #8a929e; }
 
 footer { background: var(--navy-deep); color: #b8c0cf; padding: 24px 0; font-size: .85rem; }
 
-/* logo watermark on the grey page background */
-body::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: url('./logo.png') center / 260px repeat; opacity: .14; }
+/* single logo on the grey background, beside the results heading */
+.results { position: relative; }
+.results::before { content: ''; position: absolute; top: 0; right: 0; width: min(36%, 240px); aspect-ratio: 1920 / 776; pointer-events: none; background: url('./logo.png') center / contain no-repeat; opacity: .35; }
