@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f3f5f8; color: #17202e; }
+main { max-width: 640px; margin: 0 auto; padding: 24px 16px; }
+h1 { margin: 0; font-size: 1.6rem; }
+.hint { color: #586478; }
+.card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 16px; box-shadow: 0 1px 4px #0001; }
+.card:first-of-type { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+label { display: grid; gap: 4px; font-size: .85rem; font-weight: 600; }
+input, select { font: inherit; padding: 10px; border: 1px solid #7aa7e0; border-radius: 8px; background: #dbeafe; color: inherit; width: 100%; }
+input:disabled { background: #eceff3; border-color: #ccd2da; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 8px 4px; border-bottom: 1px solid #e3e7ed; }
+.total { display: flex; justify-content: space-between; align-items: center; margin: 16px 0 0; font-weight: 600; }
+.total strong { font-size: 2rem; color: #15803d; }
