@@ -72,5 +72,7 @@ export function formatClock(seconds: number) {
 export function formatDuration(seconds: number) {
   const total = Math.round(seconds / 60);
   const h = Math.floor(total / 60);
-  return h ? `${h} j ${total % 60} m` : `${total} m`;
+  const m = total % 60;
+  if (!h) return `${m} m`;
+  return m ? `${h} j ${m} m` : `${h} j`;
 }
